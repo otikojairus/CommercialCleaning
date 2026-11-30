@@ -64,8 +64,8 @@ export const CITY_PAGES = PAGES.filter((p) => p.kind === "city");
 
 export const PILLAR_SLUG = "commercial-cleaning-services-near-me";
 
-const PHONE_DISPLAY_DEFAULT = "1-888-555-0198";
-const PHONE_E164_DEFAULT = "+18885550198";
+const PHONE_DISPLAY_DEFAULT = "1-888-457-5087";
+const PHONE_E164_DEFAULT = "+18884575087";
 
 function isPlaceholderPhone(value?: string) {
   return !value || /x{2,}/i.test(value) || value.includes("XXX");

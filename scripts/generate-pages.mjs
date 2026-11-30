@@ -109,8 +109,8 @@ export const LOCAL_PAGES = PAGES.filter((p) => p.kind === "local-install" || p.k
 export const CITY_RENTAL_PAGES = PAGES.filter((p) => p.kind === "rental-city");
 export const CITY_SERVICE_PAGES = PAGES.filter((p) => p.kind === "local-install" || p.kind === "local-repair");
 
-const PHONE_DISPLAY_DEFAULT = "1-888-555-0142";
-const PHONE_E164_DEFAULT = "+18885550142";
+const PHONE_DISPLAY_DEFAULT = "1-888-457-5087";
+const PHONE_E164_DEFAULT = "+18884575087";
 
 function isPlaceholderPhone(value?: string) {
   return !value || /x{2,}/i.test(value) || value.includes("XXX");
